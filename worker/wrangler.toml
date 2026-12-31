@@ -1,0 +1,15 @@
+name = "guaymallen-api"
+main = "src/index.js"
+compatibility_date = "2026-12-22"
+workers_dev = true
+
+[vars]
+GITHUB_OWNER = "dedalo-integraciones"
+GITHUB_REPO = "guaymallen-visitas"
+GITHUB_PATH = "visitas.json"
+GITHUB_BRANCH = "main"
+ALLOWED_ORIGINS = "https://dedalo-integraciones.github.io"
+
+[[kv_namespaces]]
+binding = "RATE"
+id = "2ceff0e0fb03456b8a065160f6d99788"

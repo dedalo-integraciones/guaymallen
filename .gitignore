@@ -1,0 +1,10 @@
+.env
+credenciales_worker.json
+**/credenciales_worker.json
+**/.dev.vars*
+.env.*
+.dev.vars
+worker/.dev.vars
+worker/node_modules/
+worker/.wrangler/
+*.log
